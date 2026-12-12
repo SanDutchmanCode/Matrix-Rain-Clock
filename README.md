@@ -26,3 +26,6 @@ Update the values near the top of the `.ino` file before flashing:
 const char *ssid = "YOUR_SSID";
 const char *password = "YOUR_PASSWORD";# Matrix-Rain-Clock
 Matrix Rain with time display
+
+*Created for the ESP32 Cheap Yellow Display (CYD) by SanDutchmanCode.*
+
